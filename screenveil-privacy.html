@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ScreenVeil Chrome Extension</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #0f172a;
+      line-height: 1.65;
+    }
+    h1 { font-size: 26px; margin-bottom: 6px; color: #312e81; }
+    h2 { font-size: 18px; margin-top: 28px; margin-bottom: 8px; }
+    .meta { color: #64748b; font-size: 14px; margin-bottom: 24px; }
+    .box {
+      background: #f1f5f9;
+      border-left: 4px solid #4f46e5;
+      padding: 14px 18px;
+      border-radius: 6px;
+      margin: 18px 0;
+    }
+    code { background: #e2e8f0; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for ScreenVeil</h1>
+  <div class="meta">Publisher: KnowerApps / KnowerLabs (Shivam Prajapati) • Effective Date: December 22, 2026</div>
+
+  <div class="box">
+    <strong>Plain-English Summary:</strong> ScreenVeil processes webpage content 100% locally inside your browser. We never read, collect, log, store, or transmit your browsing history, webpage contents, emails, API keys, revenue numbers, or screenshots to any external server.
+  </div>
+
+  <h2>1. Data We Do NOT Collect</h2>
+  <ul>
+    <li>We do <strong>not</strong> collect browsing history, URLs visited, DOM text, or page screenshots.</li>
+    <li>We do <strong>not</strong> use Google Analytics, telemetry SDKs, tracking pixels, or ad networks.</li>
+    <li>We do <strong>not</strong> sell or transfer user data to third parties.</li>
+  </ul>
+
+  <h2>2. Local Browser Storage (<code>chrome.storage.local</code>)</h2>
+  <p>ScreenVeil saves your preferences strictly inside Chrome's local storage on your device:</p>
+  <ul>
+    <li>Selected blur style and active auto-redact switches.</li>
+    <li>Custom blocked words/names you enter.</li>
+    <li>Per-URL element selectors and blur box coordinates for the "Keep blurs on reload" feature.</li>
+    <li>Optional list of domain origins where you explicitly granted "Auto-apply on site load".</li>
+    <li>Your ScreenVeil Pro license status and activation token (if you activate a Pro license).</li>
+  </ul>
+  <p>You can delete all stored rules anytime inside the ScreenVeil Options page or by uninstalling the extension.</p>
+
+  <h2>3. Payments &amp; License Verification (Polar.sh)</h2>
+  <p>If you choose to purchase ScreenVeil Pro ($9 one-time), checkout is handled by <strong>Polar Software Inc. (Polar.sh)</strong> as Merchant of Record. When you paste a license key inside ScreenVeil, the extension sends <strong>only</strong> your license key and a generic device label (<code>ScreenVeil Chrome Extension</code>) over HTTPS directly to <code>https://api.polar.sh/v1/customer-portal/license-keys/*</code> solely to verify whether your license is valid.</p>
+
+  <h2>4. Permissions Justification</h2>
+  <ul>
+    <li><code>activeTab</code> &amp; <code>scripting</code>: Injects blur CSS/DOM redaction only into the active tab when you trigger ScreenVeil.</li>
+    <li><code>storage</code>: Stores your local blur settings and saved page rules inside your browser.</li>
+    <li><code>contextMenus</code>: Adds right-click shortcuts to blur elements on the page.</li>
+    <li>Optional Host Permissions (<code>https://*/*</code>): Requested only if you explicitly enable "Auto-apply on site load" for a specific website.</li>
+  </ul>
+
+  <h2>5. Contact</h2>
+  <p>Questions about this Privacy Policy? Contact <strong>Shivam Prajapati (KnowerApps)</strong> at <a href="mailto:shivamdevsupport@gmail.com">shivamdevsupport@gmail.com</a>.</p>
+  <p><a href="/">Back to KnowerApps</a></p>
+</body>
+</html>
